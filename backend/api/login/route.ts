@@ -1,3 +1,1 @@
-export async function POST(request: Request) {
-  return Response.json({ success: true, message: "Login OK" });
-}
+export async function POST(request) { return Response.json({ ok: true, timestamp: Date.now() }); }
